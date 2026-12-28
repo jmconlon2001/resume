@@ -1,0 +1,11 @@
+# Local Claude Code settings
+.claude/
+
+# wrangler / node
+node_modules/
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+.DS_Store

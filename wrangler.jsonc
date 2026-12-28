@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "resume",
+  "compatibility_date": "2026-06-26",
+  "observability": {
+    "enabled": true
+  },
+  // Static site: files are served from the repo root, minus .assetsignore entries.
+  "assets": {
+    "directory": "."
+  }
+}

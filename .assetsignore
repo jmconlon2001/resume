@@ -1,0 +1,12 @@
+# Files in the repo that should not be served on the website
+.git
+.gitignore
+.assetsignore
+.claude
+.wrangler
+node_modules
+wrangler.jsonc
+README.md
+commit-push.sh
+ats
+JacobConlon Resume Workday.docx
